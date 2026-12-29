@@ -1,91 +1,72 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Activate Trial — WhaleGrid</title>
-  <script src="https://tailwindcss.com"></script>
-  <link href="https://googleapis.com" rel="stylesheet">
   <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: #06090f;
-      color: #f8fafc;
-      background-image: 
-        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-      background-size: 40px 40px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #06090f; color: #f8fafc;
+      background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 40px 40px; min-height: 100vh; display: flex; flex-direction: column;
     }
+    a { text-decoration: none; color: inherit; }
+    header { border-bottom: 1px solid #1e293b; background: rgba(6,9,15,0.92); }
+    .nav { max-width: 960px; margin: 0 auto; padding: 0 20px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; }
+    .logo-box { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, #34d399, #06b6d4); color: #020617; display: flex; align-items: center; justify-content: center; }
+    main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .card { width: 100%; max-width: 420px; background: #0f172a; border: 1px solid #1e293b; border-radius: 22px; padding: 30px; box-shadow: 0 20px 50px rgba(0,0,0,0.6); }
+    label { display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px; font-weight: 600; }
+    input { width: 100%; padding: 12px 14px; border-radius: 10px; background: #020617; border: 1px solid #334155; color: #fff; font-size: 14px; margin-bottom: 16px; outline: none; }
+    input:focus { border-color: #10b981; }
+    button { width: 100%; padding: 14px; border-radius: 10px; background: #10b981; color: #020617; font-weight: 700; font-size: 14px; border: none; cursor: pointer; }
+    button:hover { background: #34d399; }
+    .hidden { display: none; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col">
-
-  <header class="border-b border-slate-800/80 bg-[#06090f]/90 backdrop-blur-md">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-2.5">
-        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 flex items-center justify-center font-bold text-slate-950 text-lg">W</div>
-        <span class="font-bold text-xl tracking-tight text-white">Whale<span class="text-emerald-400">Grid</span></span>
-      </a>
-      <a href="index.html" class="text-sm text-slate-400 hover:text-white transition">&larr; Back to Home</a>
+<body>
+  <header>
+    <div class="nav">
+      <a href="index.html" class="logo"><div class="logo-box">W</div><span>Whale<span style="color:#34d399">Grid</span></span></a>
+      <a href="index.html" style="font-size:14px; color:#94a3b8;">&larr; Back to Home</a>
     </div>
   </header>
-
-  <main class="flex-1 flex items-center justify-center p-4">
-    <div class="w-full max-w-md rounded-3xl bg-slate-900/90 border border-slate-800 p-7 shadow-2xl">
-      
-      <div class="text-center mb-6">
-        <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mx-auto mb-4 font-bold text-xl">W</div>
-        <h1 class="text-2xl font-bold text-white mb-2">Activate 3-Day Free Trial</h1>
-        <p class="text-sm text-slate-400">Enter your Email and TradingView Username below for instant invite-only script access.</p>
+  <main>
+    <div class="card">
+      <div style="text-align:center; margin-bottom:22px;">
+        <h1 style="font-size:22px; margin-bottom:6px;">Activate 3-Day Free Trial</h1>
+        <p style="font-size:13px; color:#94a3b8;">Enter your Email and TradingView Username for instant invite-only script access.</p>
       </div>
-
-      <!-- Netlify Built-in Form (No Firebase Needed) -->
-      <form name="trial-requests" method="POST" data-netlify="true" id="trialForm" class="space-y-4">
+      <form name="trial-requests" method="POST" data-netlify="true" id="trialForm">
         <input type="hidden" name="form-name" value="trial-requests" />
-
-        <div>
-          <label class="block text-xs font-medium text-slate-300 mb-1.5">Your Email Address</label>
-          <input type="email" name="email" required placeholder="you@gmail.com" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-emerald-500" />
-        </div>
-
-        <div>
-          <label class="block text-xs font-medium text-slate-300 mb-1.5">TradingView Username</label>
-          <input type="text" name="tv_username" required placeholder="e.g. jitu_trader" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-emerald-500" />
-        </div>
-
-        <button type="submit" class="w-full py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition shadow-lg shadow-emerald-500/20">
-          Start 3-Day Free Trial Now
-        </button>
+        <label>Your Email Address</label>
+        <input type="email" name="email" required placeholder="you@gmail.com" />
+        <label>TradingView Username</label>
+        <input type="text" name="tv_username" required placeholder="e.g. jitu_trader" />
+        <button type="submit">Start 3-Day Free Trial Now</button>
       </form>
-
-      <div id="successBox" class="hidden text-center py-6 space-y-3">
-        <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto text-2xl">&#10003;</div>
-        <h3 class="text-lg font-bold text-white">Request Submitted!</h3>
-        <p class="text-xs text-slate-400 leading-relaxed">Your TradingView ID has been received. Your 3-day invite-only access will be enabled shortly.</p>
-        <a href="index.html" class="inline-block mt-2 text-xs text-emerald-400 hover:underline">&larr; Return to WhaleGrid</a>
+      <div id="successBox" class="hidden" style="text-align:center; padding:20px 0;">
+        <div style="font-size:32px; color:#34d399; margin-bottom:10px;">&#10003;</div>
+        <h3 style="margin-bottom:6px;">Request Submitted!</h3>
+        <p style="font-size:13px; color:#94a3b8;">Your 3-day invite-only access will be enabled shortly.</p>
       </div>
-
     </div>
   </main>
-
   <script>
     const form = document.getElementById('trialForm');
-    const successBox = document.getElementById('successBox');
-
-    form.addEventListener('submit', function (e) {
+    form.addEventListener('submit', function(e) {
       e.preventDefault();
-      const formData = new FormData(form);
       fetch('/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams(formData).toString()
-      })
-      .then(() => {
+        body: new URLSearchParams(new FormData(form)).toString()
+      }).then(function() {
         form.classList.add('hidden');
-        successBox.classList.remove('hidden');
-      })
-      .catch(() => {
-        alert('Submission error. Please try again.');
+        document.getElementById('successBox').classList.remove('hidden');
       });
     });
   </script>
