@@ -6,13 +6,7 @@
   <title>WhaleGrid — Trade Smart Money Concepts</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background-color: #06090f; color: #f8fafc;
-      background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
-      background-size: 40px 40px; line-height: 1.5;
-    }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #06090f; color: #f8fafc; background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px); background-size: 40px 40px; line-height: 1.5; }
     a { text-decoration: none; color: inherit; }
     .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
     header { position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #1e293b; background: rgba(6,9,15,0.92); }
@@ -47,64 +41,33 @@
   </style>
 </head>
 <body>
-
   <header>
     <div class="container nav">
-      <a href="index.html" class="logo">
-        <div class="logo-box">W</div>
-        <span>Whale<span style="color:#34d399">Grid</span></span>
-      </a>
-      <div class="nav-links">
-        <a href="#radar">Live Radar</a>
-        <a href="#setup">Setup</a>
-        <a href="#pricing">Free Trial</a>
-        <a href="dashboard.html" class="btn-green">Dashboard</a>
-      </div>
+      <a href="index.html" class="logo"><div class="logo-box">W</div><span>Whale<span style="color:#34d399">Grid</span></span></a>
+      <div class="nav-links"><a href="#radar">Live Radar</a><a href="#setup">Setup</a><a href="#pricing">Free Trial</a><a href="dashboard.html" class="btn-green">Dashboard</a></div>
     </div>
   </header>
-
   <section class="hero">
     <div class="badge">&#9679; Institutional Smart Money Engine</div>
     <h1>Trade Smart Money Concepts <span>Without Chart Clutter</span></h1>
     <p>High-probability institutional Order Blocks, liquidity sweeps, and clean entry zones plotted automatically on TradingView.</p>
-    <div class="hero-btns">
-      <a href="dashboard.html" class="btn-green" style="padding:13px 26px;">Start 3-Day Free Trial</a>
-      <a href="#radar" class="btn-dark">View Live Market Radar</a>
-    </div>
+    <div class="hero-btns"><a href="dashboard.html" class="btn-green" style="padding:13px 26px;">Start 3-Day Free Trial</a><a href="#radar" class="btn-dark">View Live Market Radar</a></div>
   </section>
-
   <section id="radar" class="section container">
     <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:24px; flex-wrap:wrap; gap:8px;">
-      <div>
-        <h2 style="font-size:26px;">Live Market Action Radar</h2>
-        <p style="color:#94a3b8; font-size:14px;">Click any card to toggle Bullish / Bearish Order Block preview</p>
-      </div>
+      <div><h2 style="font-size:26px;">Live Market Action Radar</h2><p style="color:#94a3b8; font-size:14px;">Click any card to toggle Bullish / Bearish Order Block preview</p></div>
       <span style="font-size:12px; color:#34d399; font-weight:700;">LIVE STRUCTURE FEED</span>
     </div>
     <div id="radarGrid" class="grid-3"></div>
   </section>
-
   <section id="setup" class="section container">
     <h2 style="text-align:center; font-size:26px; margin-bottom:28px;">3-Step Setup Guide</h2>
     <div class="grid-3">
-      <div class="card" style="cursor:default;">
-        <div class="step-num">01</div>
-        <h3 style="margin-bottom:8px;">Submit TradingView ID</h3>
-        <p style="font-size:14px; color:#94a3b8;">Open Dashboard, enter your email and TradingView username to activate your 3-day trial.</p>
-      </div>
-      <div class="card" style="cursor:default;">
-        <div class="step-num">02</div>
-        <h3 style="margin-bottom:8px;">Add Invite-Only Script</h3>
-        <p style="font-size:14px; color:#94a3b8;">Open TradingView &rarr; Indicators &rarr; Invite-Only Scripts and select WhaleGrid.</p>
-      </div>
-      <div class="card" style="cursor:default;">
-        <div class="step-num">03</div>
-        <h3 style="margin-bottom:8px;">Trade Clean Zones</h3>
-        <p style="font-size:14px; color:#94a3b8;">Execute high-RR entries when price reacts at highlighted Whale Order Blocks.</p>
-      </div>
+      <div class="card" style="cursor:default;"><div class="step-num">01</div><h3 style="margin-bottom:8px;">Submit TradingView ID</h3><p style="font-size:14px; color:#94a3b8;">Open Dashboard, enter your email and TradingView username to activate your 3-day trial.</p></div>
+      <div class="card" style="cursor:default;"><div class="step-num">02</div><h3 style="margin-bottom:8px;">Add Invite-Only Script</h3><p style="font-size:14px; color:#94a3b8;">Open TradingView &rarr; Indicators &rarr; Invite-Only Scripts and select WhaleGrid.</p></div>
+      <div class="card" style="cursor:default;"><div class="step-num">03</div><h3 style="margin-bottom:8px;">Trade Clean Zones</h3><p style="font-size:14px; color:#94a3b8;">Execute high-RR entries when price reacts at highlighted Whale Order Blocks.</p></div>
     </div>
   </section>
-
   <section id="pricing" class="section container">
     <div class="pricing">
       <span class="pill-bull">FULL ACCESS</span>
@@ -120,36 +83,29 @@
       <a href="dashboard.html" class="btn-green" style="width:100%; padding:14px;">Claim 3-Day Free Access</a>
     </div>
   </section>
-
-  <footer>
-    <p>&copy; 2026 WhaleGrid Analytics. Trading involves risk; past performance does not guarantee future results.</p>
-  </footer>
-
+  <footer><p>&copy; 2026 WhaleGrid Analytics. Trading involves risk; past performance does not guarantee future results.</p></footer>
   <script>
     const markets = [
       { symbol: 'BTC/USDT', name: 'Bitcoin Perpetual', price: '96,420.50', tf: '15M', bias: 'bullish', zone: '95,880 - 96,120' },
       { symbol: 'XAU/USD', name: 'Gold Spot', price: '2,648.20', tf: '1H', bias: 'bearish', zone: '2,654.00 - 2,659.50' },
       { symbol: 'USOIL/WTI', name: 'Crude Oil WTI', price: '71.45', tf: '30M', bias: 'bullish', zone: '70.80 - 71.10' }
     ];
-
     function renderCandles(isBull) {
-      const bars = isBull
-        ? [{h:24,y:12,b:0},{h:30,y:18,b:0},{h:20,y:26,b:0},{h:18,y:30,b:1},{h:30,y:16,b:1},{h:36,y:6,b:1}]
-        : [{h:24,y:24,b:1},{h:30,y:14,b:1},{h:18,y:10,b:1},{h:20,y:14,b:0},{h:32,y:20,b:0},{h:36,y:26,b:0}];
+      const bars = isBull ? [{h:24,y:12,b:0},{h:30,y:18,b:0},{h:20,y:26,b:0},{h:18,y:30,b:1},{h:30,y:16,b:1},{h:36,y:6,b:1}] : [{h:24,y:24,b:1},{h:30,y:14,b:1},{h:18,y:10,b:1},{h:20,y:14,b:0},{h:32,y:20,b:0},{h:36,y:26,b:0}];
       return bars.map((c, i) => {
         const col = c.b ? '#10b981' : '#ef4444';
         const x = 16 + i * 26;
-        return '<line x1="'+(x+5)+'" y1="'+(c.y-5)+'" x2="'+(x+5)+'" y2="'+(c.y+c.h+5)+'" stroke="'+col+'" stroke-width="1.5"/>' +
-               '<rect x="'+x+'" y="'+c.y+'" width="10" height="'+c.h+'" rx="2" fill="'+col+'"/>';
+        return `<line x1="${x+5}" y1="${c.y-5}" x2="${x+5}" y2="${c.y+c.h+5}" stroke="${col}" stroke-width="1.5"/><rect x="${x}" y="${c.y}" width="10" height="${c.h}" rx="2" fill="${col}"/>`;
       }).join('');
     }
-
     function renderRadar() {
       document.getElementById('radarGrid').innerHTML = markets.map((m, i) => {
         const isBull = m.bias === 'bullish';
-        return '<div onclick="toggleBias('+i+')" class="card '+(isBull ? 'bull' : 'bear')+'">' +
-          '<div class="card-top">' +
-            '<div><strong>'+m.symbol+'</strong> <span style="font-size:11px;background:#1e293b;padding:2px 7px;border-radius:5px;">'+m.tf+'</span><div style="font-size:12px;color:#94a3b8;">'+m.name+'</div></div>' +
-            '<span class="'+(isBull ? 'pill-bull' : 'pill-bear')+'">'+(isBull ? 'Bullish OB' : 'Bearish OB')+'</span>' +
-          '</div>' +
-          '<div class="chart-box"><svg width="180" height="72" viewBox="0 0 180 72">'+renderCandles(isBull)+'</svg></div>' +
+        return `<div onclick="toggleBias(${i})" class="card ${isBull ? 'bull' : 'bear'}"><div class="card-top"><div><strong>${m.symbol}</strong> <span style="font-size:11px;background:#1e293b;padding:2px 7px;border-radius:5px;">${m.tf}</span><div style="font-size:12px;color:#94a3b8;">${m.name}</div></div><span class="${isBull ? 'pill-bull' : 'pill-bear'}">${isBull ? 'Bullish OB' : 'Bearish OB'}</span></div><div class="chart-box"><svg width="180" height="72" viewBox="0 0 180 72">${renderCandles(isBull)}</svg></div><div class="card-foot"><span>Zone: <strong style="color:#e2e8f0;">${m.zone}</strong></span><strong style="color:#fff;">${m.price}</strong></div></div>`;
+      }).join('');
+    }
+    function toggleBias(i) { markets[i].bias = markets[i].bias === 'bullish' ? 'bearish' : 'bullish'; renderRadar(); }
+    renderRadar();
+  </script>
+</body>
+</html>
