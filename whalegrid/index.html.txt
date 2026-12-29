@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhaleGrid — Trade Smart Money Concepts Without Chart Clutter</title>
+  <script src="https://tailwindcss.com"></script>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #06090f;
+      color: #f8fafc;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .card-bullish {
+      border-color: rgba(16, 185, 129, 0.55);
+      box-shadow: 0 0 28px -6px rgba(16, 185, 129, 0.32);
+    }
+    .card-bearish {
+      border-color: rgba(239, 68, 68, 0.55);
+      box-shadow: 0 0 28px -6px rgba(239, 68, 68, 0.32);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#06090f]/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 flex items-center justify-center font-bold text-slate-950 text-lg">W</div>
+        <span class="font-bold text-xl tracking-tight text-white">Whale<span class="text-emerald-400">Grid</span></span>
+      </a>
+      <div class="flex items-center gap-5">
+        <a href="#radar" class="hidden sm:inline text-sm text-slate-400 hover:text-white transition">Live Radar</a>
+        <a href="#setup" class="hidden sm:inline text-sm text-slate-400 hover:text-white transition">Setup</a>
+        <a href="#pricing" class="hidden sm:inline text-sm text-slate-400 hover:text-white transition">Free Trial</a>
+        <a href="dashboard.html" class="px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-sm font-bold transition">Dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative pt-16 pb-20 px-4 sm:px-6 text-center max-w-4xl mx-auto">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-medium mb-6">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      Institutional Smart Money Engine
+    </div>
+    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
+      Trade Smart Money Concepts <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Without Chart Clutter</span>
+    </h1>
+    <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto mb-9 leading-relaxed">
+      High-probability institutional Order Blocks, liquidity sweeps, and clean entry zones plotted automatically on TradingView.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="dashboard.html" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition shadow-lg shadow-emerald-500/20">Start 3-Day Free Trial</a>
+      <a href="#radar" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-200 font-semibold text-sm transition">View Live Market Radar</a>
+    </div>
+  </section>
+
+  <section id="radar" class="py-14 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Live Market Action Radar</h2>
+        <p class="text-sm text-slate-400 mt-1">Click any card to toggle Bullish / Bearish Order Block preview</p>
+      </div>
+      <span class="text-xs mono text-emerald-400">LIVE STRUCTURE FEED</span>
+    </div>
+    <div id="radarGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+  </section>
+
+  <section id="setup" class="py-16 px-4 sm:px-6 max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white">3-Step Setup Guide</h2>
+      <p class="text-sm text-slate-400 mt-2">Go from signup to clean institutional charts in under 2 minutes</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl bg-slate-900/70 border border-slate-800">
+        <div class="w-9 h-9 rounded-lg bg-emerald-500/15 text-emerald-400 font-bold flex items-center justify-center mb-4 mono">01</div>
+        <h3 class="text-lg font-semibold text-white mb-2">Sign In &amp; Link ID</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">Open Dashboard, sign in with Google, and submit your TradingView username.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-slate-900/70 border border-slate-800">
+        <div class="w-9 h-9 rounded-lg bg-emerald-500/15 text-emerald-400 font-bold flex items-center justify-center mb-4 mono">02</div>
+        <h3 class="text-lg font-semibold text-white mb-2">Add Invite-Only Script</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">Open TradingView &rarr; Indicators &rarr; Invite-Only Scripts and select WhaleGrid.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-slate-900/70 border border-slate-800">
+        <div class="w-9 h-9 rounded-lg bg-emerald-500/15 text-emerald-400 font-bold flex items-center justify-center mb-4 mono">03</div>
+        <h3 class="text-lg font-semibold text-white mb-2">Trade Clean Zones</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">Execute high-RR entries when price reacts at highlighted Whale Order Blocks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="py-16 px-4 sm:px-6 max-w-lg mx-auto">
+    <div class="rounded-3xl bg-gradient-to-b from-slate-900 to-slate-950 border border-emerald-500/35 p-8 text-center shadow-2xl shadow-emerald-950/30">
+      <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 text-xs font-semibold uppercase tracking-wider">Full Access</span>
+      <h3 class="text-2xl font-bold text-white mt-4">3-Day Free Trial</h3>
+      <div class="my-5 flex items-baseline justify-center gap-1">
+        <span class="text-4xl font-extrabold text-white">$0</span>
+        <span class="text-slate-400 text-sm">/ 3 days</span>
+      </div>
+      <p class="text-xs text-slate-400 mb-6">Experience full SMC Order Block detection on Crypto, Gold, and Oil.</p>
+      <ul class="text-left text-sm text-slate-300 space-y-3 mb-8 border-t border-slate-800 pt-6">
+        <li class="flex items-center gap-2.5"><span class="text-emerald-400">&#10003;</span> Dynamic Bullish &amp; Bearish Order Blocks</li>
+        <li class="flex items-center gap-2.5"><span class="text-emerald-400">&#10003;</span> Zero-Clutter Institutional Zones</li>
+        <li class="flex items-center gap-2.5"><span class="text-emerald-400">&#10003;</span> Real-Time TradingView Alerts</li>
+        <li class="flex items-center gap-2.5"><span class="text-emerald-400">&#10003;</span> All Timeframes &amp; Markets Supported</li>
+      </ul>
+      <a href="dashboard.html" class="block w-full py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition">Claim 3-Day Free Access</a>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800/80 py-8 px-4 text-center text-xs text-slate-500">
+    <p>&copy; 2026 WhaleGrid Analytics. Trading involves risk; past performance does not guarantee future results.</p>
+  </footer>
+
+  <script>
+    const markets = [
+      { symbol: 'BTC/USDT', name: 'Bitcoin Perpetual', price: '96,420.50', tf: '15M', bias: 'bullish', zone: '95,880 - 96,120' },
+      { symbol: 'XAU/USD', name: 'Gold Spot', price: '2,648.20', tf: '1H', bias: 'bearish', zone: '2,654.00 - 2,659.50' },
+      { symbol: 'USOIL/WTI', name: 'Crude Oil WTI', price: '71.45', tf: '30M', bias: 'bullish', zone: '70.80 - 71.10' }
+    ];
+
+    function renderCandles(isBullish) {
+      const pattern = isBullish
+        ? [
+            { h: 26, y: 12, bull: false }, { h: 32, y: 18, bull: false }, { h: 20, y: 26, bull: false },
+            { h: 18, y: 30, bull: true },  { h: 30, y: 16, bull: true },  { h: 36, y: 6, bull: true }
+          ]
+        : [
+            { h: 24, y: 24, bull: true },  { h: 30, y: 14, bull: true },  { h: 18, y: 10, bull: true },
+            { h: 20, y: 14, bull: false }, { h: 32, y: 20, bull: false }, { h: 36, y: 26, bull: false }
+          ];
+
+      return pattern.map((c, idx) => {
+        const color = c.bull ? '#10b981' : '#ef4444';
+        const x = 16 + idx * 26;
+        return '<line x1="' + (x + 5) + '" y1="' + (c.y - 5) + '" x2="' + (x + 5) + '" y2="' + (c.y + c.h + 5) + '" stroke="' + color + '" stroke-width="1.5" />' +
+               '<rect x="' + x + '" y="' + c.y + '" width="10" height="' + c.h + '" rx="2" fill="' + color + '" />';
+      }).join('');
+    }
+
+    function renderRadar() {
+      const grid = document.getElementById('radarGrid');
+      grid.innerHTML = markets.map((m, i) => {
+        const isBull = m.bias === 'bullish';
+        const cardClass = isBull ? 'card-bullish' : 'card-bearish';
+        const badgeClass = isBull ? 'bg-emerald-500/15 text-emerald-400' : 'bg-red-500/15 text-red-400';
+        const badgeText = isBull ? 'Bullish OB' : 'Bearish OB';
+
+        return '<div onclick="toggleBias(' + i + ')" class="cursor-pointer rounded-2xl bg-slate-900/85 border p-5 transition-all duration-300 ' + cardClass + '">' +
+          '<div class="flex items-center justify-between mb-3">' +
+            '<div>' +
+              '<div class="flex items-center gap-2">' +
